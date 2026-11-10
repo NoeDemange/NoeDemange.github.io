@@ -165,6 +165,13 @@
       "title": "Présentations",
       "entries": [
         {
+          "name": "WEPA 2026",
+          "publisher": "",
+          "releaseDate": "2026-11-04",
+          "url": "/assets/pdf/WEPA_2026_presentation.pdf",
+          "summary": "Complexity of Finding and Enumerating Interconnection Trees."
+        },
+        {
           "name": "Table-ronde Doctorants",
           "publisher": "UFR des sciences de l’UVSQ-Université Paris-Saclay, Versailles",
           "releaseDate": "2026-02-05",
